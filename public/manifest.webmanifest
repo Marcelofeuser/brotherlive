@@ -1,0 +1,27 @@
+{
+  "name": "BrotherLive — Amigo de IA em Voz",
+  "short_name": "BrotherLive",
+  "description": "Companheiro de IA 100% em voz com ativação pelo nome, leitura de emoção, memória viva e reconhecimento de vozes em grupo.",
+  "start_url": "/?mode=app",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#13110F",
+  "theme_color": "#13110F",
+  "lang": "pt-BR",
+  "categories": ["lifestyle", "social", "entertainment"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
